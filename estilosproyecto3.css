@@ -1,0 +1,176 @@
+html{background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),    /*le pongo a la imagen del fondo un filto oscuro pqra que se distingan las letras en blanco*/
+    url('https://img.magnific.com/fotos-premium/fondo-fibra-carbono_1155277-3131.jpg?semt=ais_hybrid&w=740&q=80');
+     background-size: cover;                   /*le ponemos a la imagen de fondo sus caracteristicas, posición...*/
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;}
+body{
+  font: italic normal 16px Arial, Verdana, sans-serif;             /*en el body determinamos los estilos de todo el texto, blanco, los margenes etc*/
+  margin: 0 auto;
+  color: white;
+  max-width: 800px;
+  padding: 20px;
+}
+.Encabezado{
+  font-family: critter , fantasy;
+  font-size:4rem;
+  letter-spacing: 10px;
+  margin:20px;
+  padding:10px;
+  width: 1000px;
+  height: 100px;
+  text-align: center;
+  border: 7px dashed red;
+  background: radial-gradient(circle, #FF2800, #000000);     /*utilizo para el fondo del encabezado un degradado radial de rojo a negro*/
+  color:  white;
+
+
+}
+.introduction{margin:20px;
+             padding: 10px;
+              width:1000px;
+             border:2px dotted grey;
+             text-align: center;}
+.Index{color: white;
+       width:1000px;
+       heigth:50px;
+       margin:20px;
+       padding:2px;
+      border: 2px solid #AD0000;
+      background-color: #AD0000;
+      text-align: justify}
+.hipervinculo{text-decoration:none;
+               display: inline-block;
+              color:#FFFFFF;
+              border:2px solid #FF0000;
+              border-radius: 6px;
+              background-color: #FF0000;
+              width:150px;
+              height: 20px;
+              margin:5px;
+              padding: 5px;
+              text-align: center}
+.hipervinculo:hover{text-decoration:none;            /*Utilizo la función "hover", para que cuando se pase el ratón por encima de los enlaces estos adquieran un estilo distinto y te lleven a la la página en caso de pulsarlos. Le ponemos a cada enlace su estilo normal y su hover.*/ 
+               display: inline-block;
+              color:#B3B3B3;
+              border:2px solid #FF0000;
+              border-radius: 6px;
+              background-color: #751400;
+              margin:5px;
+              padding: 5px;
+              width:150px;
+              height: 20px;
+              text-align: center}
+
+.Aerodinámica{color: white;
+       width:1000px;
+       heigth:50px;
+       margin:20px;
+       padding:2px;
+      border: 2px solid #AD0000;
+      background-color: #AD0000;
+      text-align: justify}
+  .enlaces{padding: 10px;
+           margin: 20px;
+          border: 3px dashed #AD0000;
+          background-color: #AD0000,  opacity: 0.4;}
+.enlace{display: inline-block;
+              color:#FFFFFF;
+              border:2px solid #FF0000;
+              border-radius: 6px;
+              background-color: #FF0000;
+              width:380px;
+              height: 20px;
+              margin:5px;
+              padding: 5px;
+              text-align:center}
+.enlace:hover{display: inline-block;
+              color:#B3B3B3;
+              border:2px solid #FF0000;
+              border-radius: 6px;
+              background-color: #751400;
+              margin:5px;
+              padding: 5px;
+              width:380px;
+              height: 20px;
+              text-align: center}
+
+.conceptos-aerodinámicos{color: white;
+       width:1000px;
+       heigth:50px;
+       margin:20px;
+       padding:2px;
+      border: 2px solid #AD0000;
+      background-color: #AD0000;
+      text-align: justify}
+.downforce{width: 1000px;
+           border: solid #750000;
+          background-color: #750000}
+.coanda{width: 1000px;
+           border: solid #750000;
+          background-color: #750000}
+.Bernulli{width: 1000px;
+           border: solid #750000;
+          background-color: #750000}
+.video-soporte{border: 2px grey dotted}
+.Dinámica{color: white;
+       width:1000px;
+       heigth:50px;
+       margin:20px;
+       padding:2px;
+      border: 2px solid #AD0000;
+      background-color: #AD0000;
+      text-align: justify}
+.agarre{width: 1000px;
+           border: solid #750000;
+          background-color: #750000}
+.slicks{ width: 350px; 
+         border: 1px solid #470000;
+       background-color: #470000}
+.wet{width: 350px; 
+         border: 1px solid #470000;
+       background-color: #470000}
+.frenos{width: 500px;
+           border: 1px solid #750000;
+          background-color: #750000}
+/*A continuación le ponemos a cada imagen un borde redondeado de color rojo*/
+.imagen{border: 3px solid #FF0000;
+        border-radius: 7px;
+       width: 500px;}
+
+             
+
+.información{border: 3px dashed grey;
+            padding: 20px}
+.medios{color: #FFC800}
+.duros{color: #E3E3E3}
+.blandos{color: #FF0000}
+.Intermedio{color: #07BD00;}
+.lluvia{color:#008CFF}
+.correo{display: inline-block;
+              color:#FFFFFF;
+              border:2px solid #FF0000;
+              border-radius: 6px;
+              background-color: #FF0000;
+              width:180px;
+              height: 20px;
+              margin:5px;
+              padding: 5px;
+              text-align:center}
+.correo:hover{display: inline-block;
+              color:#B3B3B3;
+              border:2px solid #FF0000;
+              border-radius: 6px;
+              background-color: #751400;
+              width:180px;
+              height: 20px;
+              margin:5px;
+              padding: 5px;
+              text-align:center}
+.oculto{display: none;}
+
+
+
+
+
+
